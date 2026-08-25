@@ -1,4 +1,4 @@
-# mearm-inverse-kinematics
+# MeArm Forward kinematics
 
 ##Overview
 This project implements inverse kinematics to control a MeArm robotic arm.  
