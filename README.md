@@ -23,3 +23,6 @@ It was observed during testing that the servos couldn't support the weight of fu
 For elbow: 10 to 140 deg
 For shoulder: 40 to 180 deg
 For Base: 0 to 180 deg
+
+**Maths required**
+<img width="3024" height="4032" alt="IMG_0814" src="https://github.com/user-attachments/assets/2ed8992d-d13d-4268-a52e-888bbdf88a0a" />
