@@ -2,8 +2,8 @@
 Author: **Jake Briscoe** University of Bath
 
 **Objective**
-This project implements inverse kinematics to control a MeArm robotic arm.  
-The goal is to move the arm’s end-effector precisely to a desired position (x, y, z) using mathematical models and code. 
+This project implements forward kinematics to control a MeArm robotic arm.  
+The goal is to move the arm’s end effector to a the required position by the user input of the angles for each three respective servo joints. This will also output the respective distances from the origin on a 3D cartesian plane and output on serial monitor.
 
 **Plan**
 Implement functional Forward Kinematic control using serial monitor to test and verify
